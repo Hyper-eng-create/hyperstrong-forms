@@ -404,7 +404,7 @@ window.CFG = {freeExport:true,
     {t:"Electrical interfaces and cabling", sub:"pre-energization", groups:[{items:[
       "All DC power cables (PCS ↔ BESS) installed correctly, polarity verified, fuses in place, torqued according to the manual.",
       "RMU MV AC cables phased correctly (phase sequence confirmed); tightening torque per spec.",
-      "Communication cables (BMS ↔ PCS ↔ EMS) connected with correct pinouts/terminals; tested end-to-end.",
+      "Communication cables (BMS ↔ PCS ↔ EMS) connected with correct pinouts/terminals; tested end-to-end. Recommended: female keystone for the RJ45 connection.",
       "All power/control cables properly sized, insulated, routed and protected against mechanical damage.",
       "Fuses, SPDs, breakers and isolators installed and verified (all switches/breakers in OPEN position; mechanical operation OK).",
       "Cable entries sealed; bottom cable holes blocked.",
@@ -419,7 +419,7 @@ window.CFG = {freeExport:true,
       "No exposed live parts; all terminals protected.",
       "Clearance and ventilation adequate."]}]},
     {t:"Pre-energization electrical tests", sub:"attach Megger / Fluke reports", groups:[{items:[
-      ["Insulation resistance (IR) test on all cables.", V("MΩ","Record the lowest measured value; attach the Megger report as a photo")],
+      ["Insulation resistance (IR) test on all cables, according to Israeli regulations and approved by an inspector.", V("MΩ","Record the lowest measured value; attach the Megger report as a photo")],
       ["Continuity and polarity checks on all power cables.", V("Ω","Record value")],
       ["Torque verification on all busbars, terminations and cable lugs.", V("Nm","Record values per connection type")]]}]},
     {t:"Overall readiness and punch list", groups:[{items:[
@@ -1819,6 +1819,7 @@ render();
 })();
 
 </script>
+<script>Object.assign(window.HE, {"Communication cables (BMS ↔ PCS ↔ EMS) connected with correct pinouts/terminals; tested end-to-end. Recommended: female keystone for the RJ45 connection.": "כבלי התקשורת (BMS ↔ PCS ↔ EMS) מחוברים עם פינאוט/הדקים נכונים; נבדקו מקצה לקצה. מומלץ: שקע keystone נקבה לחיבור ה-RJ45.", "Insulation resistance (IR) test on all cables, according to Israeli regulations and approved by an inspector.": "בדיקת התנגדות בידוד (IR) לכל הכבלים, לפי התקנות בישראל ובאישור בודק."});</script>
 <script>window.I18N && I18N.start();</script>
 <script>if ('serviceWorker' in navigator) window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));</script>
 </body></html>
