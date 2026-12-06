@@ -320,7 +320,7 @@ const V = (unit, hint) => ({unit, hint});
 const F = (k, l, t, extra) => Object.assign({k, l, t: t || "text"}, extra || {});
 const PROJECT_FIELDS = [F("projectName","Project name"), F("customer","Customer"), F("epc","EPC"), F("site","Site name / identifier"), F("pmContact","PM contact info"), F("location","Project location")];
 const PRODUCT_FIELDS = [F("batteryType","Battery unit type"), F("mwType","MW unit type"), F("mvSN","MV SN", "text", {mono:true, snPhoto:true}),
-  F("transformerSN","Transformer SN", "text", {mono:true, snPhoto:true}), F("rmuType","MV / RMU type"), F("rmuSN","MV / RMU SN", "text", {mono:true, snPhoto:true})];
+  F("transformerType","Transformer type / rating"), F("transformerSN","Transformer SN", "text", {mono:true, snPhoto:true}), F("rmuType","MV / RMU type"), F("rmuSN","MV / RMU SN", "text", {mono:true, snPhoto:true})];
 const UNIT_TABLES = [
   {type:"table", k:"bessUnits", title:"BESS units", hint:"Add every BESS unit on site", numbered:true, addLabel:"Add BESS unit", autoName:"BESS",
     cols:[{k:"name", l:"Unit name / ID"}, {k:"sn", l:"Serial number (SN)", mono:true}, {k:"snPhoto", l:"SN plate photo", t:"photo"}], rows:[["BESS 1"]]},
@@ -1760,6 +1760,7 @@ render();
 })();
 
 </script>
+<script>Object.assign(window.HE, {"Transformer type / rating":"סוג / הספק השנאי"});</script>
 <script>window.I18N && I18N.start();</script>
 <script>if ('serviceWorker' in navigator) window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));</script>
 </body></html>

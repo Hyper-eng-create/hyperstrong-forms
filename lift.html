@@ -320,7 +320,7 @@ const V = (unit, hint) => ({unit, hint});
 const F = (k, l, t, extra) => Object.assign({k, l, t: t || "text"}, extra || {});
 const PROJECT_FIELDS = [F("projectName","Project name"), F("customer","Customer"), F("epc","EPC"), F("site","Site name / identifier"), F("pmContact","PM contact info"), F("location","Project location")];
 const PRODUCT_FIELDS = [F("batteryType","Battery unit type"), F("mwType","MW unit type"), F("mvSN","MV SN", "text", {mono:true, snPhoto:true}),
-  F("transformerSN","Transformer SN", "text", {mono:true, snPhoto:true}), F("rmuType","MV / RMU type"), F("rmuSN","MV / RMU SN", "text", {mono:true, snPhoto:true})];
+  F("transformerType","Transformer type / rating"), F("transformerSN","Transformer SN", "text", {mono:true, snPhoto:true}), F("rmuType","MV / RMU type"), F("rmuSN","MV / RMU SN", "text", {mono:true, snPhoto:true})];
 const UNIT_TABLES = [
   {type:"table", k:"bessUnits", title:"BESS units", hint:"Add every BESS unit on site", numbered:true, addLabel:"Add BESS unit", autoName:"BESS",
     cols:[{k:"name", l:"Unit name / ID"}, {k:"sn", l:"Serial number (SN)", mono:true}, {k:"snPhoto", l:"SN plate photo", t:"photo"}], rows:[["BESS 1"]]},
@@ -1790,6 +1790,7 @@ render();
 
 </script>
 <script>Object.assign(window.HE, {"More photos":"צילומים נוספים","Tilt indicator":"מחוון הטיה","Photos before lifting":"צילומים לפני ההנפה","Photos during lifting":"צילומים במהלך ההנפה","Tap Photo under each item; you can add several photos to every item":"לחצו על צילום מתחת לכל פריט; אפשר להוסיף כמה צילומים לכל פריט","Site overview":"מבט כללי על האתר","Access road / travel path":"דרך גישה / מסלול נסיעה","Crane set-up and outriggers":"העמדת המנוף והרגליות","Exclusion zone and barriers":"אזור הרחקה וגידור","Units on the truck":"היחידות על המשאית","Transport damage check":"בדיקת נזקי הובלה","Tilt indicators on arrival":"מחווני הטיה בהגעה","Lifting gear and rigging":"ציוד הרמה ורתמות","Foundation / plinth":"יסוד / משטח","Photos after lifting":"צילומים לאחר ההנפה","Units in final position":"היחידות במיקום הסופי","Level check (spirit level / laser)":"בדיקת פילוס (פלס / לייזר)","Contact with foundation / supports":"מגע עם היסוד / התמיכות","Service clearances":"מרווחי שירות","Corner fittings":"פינות הנפה","Doors open and close":"פתיחה וסגירה של דלתות","Site overview after placement":"מבט כללי על האתר לאחר ההצבה","No photos.":"אין צילומים.","Site, crane set-up, exclusion zone, units on the truck and foundation, with a short caption":"האתר, העמדת המנוף, אזור ההרחקה, היחידות על המשאית והיסוד, עם כיתוב קצר","Rigging, trial lift and placement of each unit, with a short caption":"ציוד הרמה, הרמת ניסיון והצבה של כל יחידה, עם כיתוב קצר","Photo of the tilt indicator, every side and the roof for each unit; check corner fittings and look for coolant leaks":"צילום של מחוון ההטיה, של כל צד ושל הגג לכל יחידה; בדוק את פינות ההנפה וחפש דליפות נוזל קירור"});</script>
+<script>Object.assign(window.HE, {"Transformer type / rating":"סוג / הספק השנאי"});</script>
 <script>window.I18N && I18N.start();</script>
 <script>if ('serviceWorker' in navigator) window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));</script>
 </body></html>

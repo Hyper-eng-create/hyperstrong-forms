@@ -132,10 +132,14 @@ val(rows[7], 1, '{{f.batteryType}}', 0); val(rows[7], 3, '{{units.bess}}', 2)
 val(rows[10], 1, '{{f.mwType}}', 0); val(rows[10], 3, '{{f.transformerSN}}', 2)
 
 # blank row under MW Unit: MV SN + PCS units
+trow = copy.deepcopy(rows[10])
+lab(trow, 0, 'Transformer type / rating', rows[10], 0); val(trow, 1, '{{f.transformerType}}', 0)
+lab(trow, 2, 'MV SN', rows[10], 2); val(trow, 3, '{{f.mvSN}}', 2)
 mvrow = copy.deepcopy(rows[10])
-lab(mvrow, 0, 'MV SN', rows[10], 0); val(mvrow, 1, '{{f.mvSN}}', 0)
-lab(mvrow, 2, 'PCS SN', rows[10], 2); val(mvrow, 3, '{{units.pcs}}', 2)
-rows[10].addnext(mvrow)
+lab(mvrow, 0, 'PCS SN', rows[10], 0); val(mvrow, 1, '{{units.pcs}}', 0)
+lab(mvrow, 2, ' ', rows[10], 2); val(mvrow, 3, '', 2)
+rows[10].addnext(trow)
+trow.addnext(mvrow)
 val(rows[13], 1, '{{f.rmuType}}', 0); val(rows[13], 3, '{{f.rmuSN}}', 2)
 # the tall empty rows under Battery Unit / MW Unit are the photo areas: BESS / PCS SN plate photos
 for ri, tk in ((8, 'photos.bess'), (11, 'photos.pcs')):
