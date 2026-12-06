@@ -408,7 +408,7 @@ window.CFG = {freeExport:true, word:true, docxTpl:"assets/comm_cold.docx",
         "AC input cables connected to correct terminals (SCDC and AUX panel).",
         "Phase sequence and neutral/ground continuity checked."]},
       {t:"Communication cables", items:[
-        ["PMS, BAMS and PCS communication lines connected per topology diagrams; topology version recorded and connections photographed.", V("rev.","Topology version")],
+        "PMS, BAMS and PCS communication lines connected per topology diagrams. Write the topology version in the comment and add a photo of the connections.",
         ["Client network cable terminated to a female keystone jack, with a flexible patch cable for the final connection.", null, true]]}]},
     {t:"Internal equipment inspection", groups:[
       {t:"Racks and packs", items:[
@@ -1820,6 +1820,7 @@ render();
 </script>
 <script>Object.assign(window.HE, {"Latest approved drawings, SLDs and wiring diagrams are available; drawing version recorded.": "השרטוטים, תרשימי ה-SLD ותרשימי החיווט המאושרים העדכניים זמינים; גרסת השרטוטים נרשמה.", "Drawing version": "גרסת שרטוטים", "rev.": "גרסה", "HVAC units visually inspected (BESS).": "יחידות ה-HVAC נבדקו ויזואלית (BESS).", "All internal BESS cabinets (SCDC, rack frames, HVAC) bonded to main ground bar.": "כל הארונות הפנימיים של ה-BESS (SCDC, מסגרות הראקים, HVAC) מחוברים לפס ההארקה הראשי.", "PMS, BAMS and PCS communication lines connected per topology diagrams; topology version recorded and connections photographed.": "קווי התקשורת של PMS, BAMS ו-PCS מחוברים לפי תרשימי הטופולוגיה; גרסת הטופולוגיה נרשמה והחיבורים צולמו.", "Topology version": "גרסת טופולוגיה"});</script>
 <script>Object.assign(window.HE, {"Transformer type / rating":"סוג / הספק השנאי"});</script>
+<script>Object.assign(window.HE, {"PMS, BAMS and PCS communication lines connected per topology diagrams. Write the topology version in the comment and add a photo of the connections.": "קווי התקשורת של PMS, BAMS ו-PCS מחוברים לפי תרשימי הטופולוגיה. רשמו את גרסת הטופולוגיה בהערה והוסיפו צילום של החיבורים."});</script>
 <script>window.I18N && I18N.start();</script>
 <script>if ('serviceWorker' in navigator) window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));</script>
 <script src="lib/commdocx.js"></script>
